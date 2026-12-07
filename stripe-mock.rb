@@ -5,20 +5,20 @@
 class StripeMock < Formula
   desc "stripe-mock is a mock HTTP server that responds like the real Stripe API. It can be used instead of Stripe's testmode to make test suites integrating with Stripe faster and less brittle."
   homepage "https://github.com/stripe/stripe-mock"
-  version "0.206.0"
+  version "0.207.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/stripe/stripe-mock/releases/download/v0.206.0/stripe-mock_0.206.0_darwin_amd64.tar.gz"
-      sha256 "bfe2cd0d5da86fb822f3d188d091d8af4c6074ce21b40a89eb08995ef2ff1e93"
+      url "https://github.com/stripe/stripe-mock/releases/download/v0.207.0/stripe-mock_0.207.0_darwin_amd64.tar.gz"
+      sha256 "db6078febc3a9e24acc5f3ab45553d885fad0befad5baf6b96b1331b0c13819a"
 
       define_method(:install) do
         bin.install "stripe-mock"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/stripe/stripe-mock/releases/download/v0.206.0/stripe-mock_0.206.0_darwin_arm64.tar.gz"
-      sha256 "a476275b472d8e2b12e9a9d0d7815afb5042b13474d282e0addb7cd7ba3dc6d2"
+      url "https://github.com/stripe/stripe-mock/releases/download/v0.207.0/stripe-mock_0.207.0_darwin_arm64.tar.gz"
+      sha256 "eded736a7d252bd95a168e5666377e383214ef35a1d83b350f4c10856849ae43"
 
       define_method(:install) do
         bin.install "stripe-mock"
@@ -28,15 +28,15 @@ class StripeMock < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stripe/stripe-mock/releases/download/v0.206.0/stripe-mock_0.206.0_linux_amd64.tar.gz"
-      sha256 "b6fe5a8f02aaeb5a5001710b304fc93a222f1983a9a6050a38f55cfdc48b8d19"
+      url "https://github.com/stripe/stripe-mock/releases/download/v0.207.0/stripe-mock_0.207.0_linux_amd64.tar.gz"
+      sha256 "8aaca2f264f28eec9b2fa1d79044617c776ce0e61f96ab2342bca603dede8a81"
       define_method(:install) do
         bin.install "stripe-mock"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/stripe/stripe-mock/releases/download/v0.206.0/stripe-mock_0.206.0_linux_arm64.tar.gz"
-      sha256 "4211996f385e09a3705d3e7579134c520255261f442d804da0ac0ec7bd39f252"
+      url "https://github.com/stripe/stripe-mock/releases/download/v0.207.0/stripe-mock_0.207.0_linux_arm64.tar.gz"
+      sha256 "9c5e54e5ca62baa88e8206ac99432b9e98563d224b4a9d9615b0d998939b55c8"
       define_method(:install) do
         bin.install "stripe-mock"
       end
